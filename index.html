@@ -394,7 +394,13 @@
     .routes .rlist{margin-top:14px}
   }
 </style>
-<script>document.documentElement.classList.add('js')</script>
+<link rel="canonical" href="https://harshrajpathak.vercel.app/">
+<script>
+  // send visitors on any old/auto-generated address to the main one
+  if (/\.vercel\.app$/.test(location.hostname) && location.hostname !== 'harshrajpathak.vercel.app')
+    location.replace('https://harshrajpathak.vercel.app' + location.pathname + location.search + location.hash);
+  document.documentElement.classList.add('js');
+</script>
 </head>
 <body>
 <div class="progress" id="progress"></div>

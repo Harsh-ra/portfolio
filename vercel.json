@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "harsh-portfolio-three-azure.vercel.app" }],
+      "destination": "https://harshrajpathak.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}

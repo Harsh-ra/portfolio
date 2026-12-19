@@ -304,6 +304,13 @@
   .about .trio span{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:var(--ink);color:var(--paper);font-size:15px}
   .about .trio span i{width:7px;height:7px;border-radius:50%;background:var(--lime)}
 
+  .about .stack{margin-top:30px;padding-top:22px;border-top:1px dashed var(--line)}
+  .about .stack h3{font-family:var(--mono);font-size:12px;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin:0 0 12px}
+  .about .stack ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+  .about .stack li{font-family:var(--mono);font-size:13.5px;padding:7px 13px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink-2)}
+  .price-note{margin:28px 0 0;padding:22px 24px;border-radius:14px;border:1px dashed var(--d-line);color:#b3bdb7;font-size:15.5px;max-width:860px}
+  .price-note b{color:var(--d-text);font-weight:500}
+
   /* ---------------- contact ---------------- */
   .contact{background:var(--d-bg);color:var(--d-text);padding:120px 0 100px;position:relative;overflow:hidden}
   .contact::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
@@ -321,6 +328,14 @@
   .c-btns{display:flex;flex-wrap:wrap;gap:12px}
   .btn.outline{border-color:rgba(232,236,230,.3);color:var(--d-text)}
   .btn.outline:hover{border-color:var(--lime);color:var(--lime)}
+  .enq{display:grid;gap:14px;max-width:540px}
+  .enq label{display:grid;gap:7px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--d-mute)}
+  .enq input,.enq textarea{font-family:var(--sans);font-size:16px;letter-spacing:0;text-transform:none;line-height:1.45;color:var(--d-text);background:var(--d-2);border:1px solid var(--d-line);border-radius:12px;padding:12px 14px;resize:vertical;transition:border-color .2s}
+  .enq input:focus,.enq textarea:focus{outline:none;border-color:var(--lime)}
+  .enq ::placeholder{color:#5f6c66}
+  .enq .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .enq .c-btns{margin-top:6px}
+  .enq .fine{margin:0;font-size:13px;color:var(--d-mute)}
   .meta-row{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px;font-family:var(--mono);font-size:12.5px;color:var(--d-mute)}
   .meta-row b{color:var(--d-text);font-weight:500}
   .tiles{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -392,9 +407,23 @@
     .field{grid-template-columns:90px 1fr}
     .marquee .label{display:none}
     .routes .rlist{margin-top:14px}
+    .enq .row2{grid-template-columns:1fr}
   }
 </style>
 <link rel="canonical" href="https://harshrajpathak.vercel.app/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Harsh Raj Pathak",
+  "url": "https://harshrajpathak.vercel.app/",
+  "jobTitle": "AI-native developer",
+  "description": "Builds systems using AI, and integrates AI into the systems businesses already use: AI agents, automation workflows and AI features.",
+  "knowsAbout": ["AI agents", "Automation workflows", "AI integration", "Python", "JavaScript", "Large language models", "OpenAI", "Claude Code", "n8n", "Make"],
+  "address": {"@type": "PostalAddress", "addressLocality": "Noida", "addressCountry": "IN"},
+  "sameAs": ["https://www.linkedin.com/in/harshrajpathak"]
+}
+</script>
 <script>
   // send visitors on any old/auto-generated address to the main one
   if (/\.vercel\.app$/.test(location.hostname) && location.hostname !== 'harshrajpathak.vercel.app')
@@ -428,8 +457,8 @@
         <span class="eyebrow rv">AI agents · Automation · AI integration</span>
         <h1 class="rv d1">AI agents &amp; automations that give your team <em class="s">hours back.</em></h1>
         <p class="intro rv d2">
-          I'm Harsh, a freelance AI developer. For the last two years I've been building
-          <b>AI agents</b>, <b>automation workflows</b> and <b>AI features inside real businesses</b>,
+          I'm Harsh, an AI-native developer. I build systems with AI, and I build AI into the systems
+          businesses already run: <b>AI agents</b>, <b>automation workflows</b> and <b>AI features inside real businesses</b>,
           including a clinic system that writes the prescription while the doctor talks.
         </p>
         <div class="ctas rv d3">
@@ -661,8 +690,19 @@
         <div><h4>Where it is now</h4>
           <div class="nums">
             <div><b class="big" data-count="7" data-suffix="+">7+</b><span>clinics onboarded</span></div>
-            <div><b class="big" data-count="270" data-suffix="+">270+</b><span>patient records</span></div>
+            <div><b class="big" data-count="7" data-suffix="+">7+</b><span>doctors using it</span></div>
+            <div><b class="big" data-count="279" data-suffix="+">279+</b><span>patient records</span></div>
+            <div><b class="big">99.5%</b><span>platform uptime</span></div>
           </div>
+        </div>
+      </div>
+      <p class="note"><b>How patient data is handled:</b> hosted in India, encrypted with 256-bit AES, and every access to patient records is logged. The AI drafts and assists. It does not diagnose. Figures as shown on ogacare.in.</p>
+
+      <div class="quote rv">
+        <div class="qm">“</div>
+        <div>
+          <blockquote>OGA Care cut our prescription time in half.</blockquote>
+          <cite><b>Dr. Ananya Rao</b>, Physician, Bengaluru, an OGA Care clinic</cite>
         </div>
       </div>
     </article>
@@ -716,6 +756,17 @@
       </div>
       <p class="note">Illustration of how route planning works in VIAOGA. I worked on the business workflows and AI-powered features.</p>
 
+      <div class="story rv">
+        <div><h4>The problem</h4><p>Dispatchers spent their mornings planning routes by hand, then chased drivers on WhatsApp to find out what was delivered.</p></div>
+        <div><h4>What it does</h4><p>Orders come in by CSV or API, an optimiser plans routes around van capacity, opening hours and shift ends, and drivers capture photo and signature proof at every stop.</p></div>
+        <div><h4>Where it is now</h4>
+          <div class="nums">
+            <div><b class="big">2</b><span>countries live: India and the UAE</span></div>
+            <div><b class="big">100s</b><span>of stops sequenced in seconds</span></div>
+          </div>
+        </div>
+      </div>
+
       <div class="quote rv">
         <div class="qm">“</div>
         <div>
@@ -747,6 +798,7 @@
       <div class="rv d1"><b>You own everything.</b>Code, accounts and API keys are in your name from day one. No lock-in.</div>
       <div class="rv d2"><b>Honest answers.</b>If AI is the wrong tool for your problem, I'll tell you, even if it means a smaller project.</div>
     </div>
+    <p class="price-note rv"><b>What does it cost?</b> There's no fixed price list, because every business needs something different. First I understand your requirement, then we talk it through and agree a fixed price before any work starts.</p>
   </div>
 </section>
 
@@ -758,10 +810,14 @@
       <h2 class="rv d1">Two years of freelancing, building AI <em class="s">people actually use.</em></h2>
     </div>
     <div class="body">
-      <p class="rv">I've been working as a freelancer for the last two years. We build AI agents and automation workflows, and we integrate AI into the systems you already run.</p>
+      <p class="rv">I've been working as a freelancer for the last two years as an AI-native developer. I build systems using AI, and I integrate AI into the systems you already run, from AI agents to automation workflows.</p>
       <p class="rv d1">What I've learned: the hard part of AI isn't the model, it's fitting it into how people already work. A doctor won't change how they consult. A driver won't learn a complicated app. So the AI has to fit into their day, not the other way round.</p>
-      <p class="rv d2">Based in Noida, India. I work with businesses anywhere, remotely, across time zones.</p>
+      <p class="rv d2">Based in Noida, India. I work with businesses anywhere, remotely, across time zones: as a freelancer on fixed-price projects, or part-time and on contract with startups building AI into their product.</p>
       <div class="trio rv d3"><span><i></i>AI agents</span><span><i></i>Automation workflows</span><span><i></i>AI integration</span></div>
+      <div class="stack rv d3">
+        <h3>Tools I work with</h3>
+        <ul><li>Python</li><li>JavaScript</li><li>LLMs · OpenAI</li><li>Claude Code</li><li>n8n</li><li>Make</li></ul>
+      </div>
     </div>
   </div>
 </section>
@@ -771,13 +827,21 @@
   <div class="wrap">
     <div class="c-grid">
       <div>
-        <span class="avail rv"><i></i>Taking new projects</span>
+        <span class="avail rv"><i></i>Taking new projects · open to part-time roles</span>
         <h2 class="rv d1">Have a task AI should be <em class="s">doing?</em></h2>
-        <p class="lede rv d2">Tell me in a few lines what your business does and which task feels slow or repetitive. I'll reply with honest ideas on what AI can and can't do for it.</p>
-        <div class="c-btns rv d3">
-          <a class="btn lime" href="mailto:harshrajpathak10@gmail.com?subject=Project%20enquiry">Email me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-          <a class="btn outline" href="https://wa.me/918448943149" target="_blank" rel="noopener">Chat on WhatsApp</a>
-        </div>
+        <p class="lede rv d2">Tell me in a few lines what your business does and which task feels slow or repetitive. I'll reply with honest ideas on what AI can and can't do for it, and we can set up a free call from there.</p>
+        <form class="enq rv d3" id="enq">
+          <div class="row2">
+            <label>Your name<input name="name" required autocomplete="name"></label>
+            <label>Business<input name="biz" autocomplete="organization" placeholder="e.g. Dental clinic, Delhi"></label>
+          </div>
+          <label>What should AI take off your plate?<textarea name="task" rows="3" required placeholder="e.g. Our staff types 40 handwritten forms into Excel every day"></textarea></label>
+          <div class="c-btns">
+            <button class="btn lime" type="submit" value="wa">Send on WhatsApp <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+            <button class="btn outline" type="submit" value="mail">Send by email</button>
+          </div>
+          <p class="fine">Opens WhatsApp or your email app with your message filled in. Nothing is stored on this site.</p>
+        </form>
       </div>
       <div class="tiles">
         <a class="tile rv" href="mailto:harshrajpathak10@gmail.com?subject=Project%20enquiry" aria-label="Email: harshrajpathak10@gmail.com">
@@ -906,6 +970,17 @@
     requestAnimationFrame(step);
   }), {threshold:.6});
   $$('[data-count]').forEach(el => cio.observe(el));
+
+  /* enquiry form: opens WhatsApp or email with the message filled in */
+  $('#enq').addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target, v = n => f.elements[n].value.trim();
+    const msg = `Hi Harsh, I'm ${v('name')}${v('biz') ? ` from ${v('biz')}` : ''}.\n\nWhat I'd like AI to handle: ${v('task')}`;
+    if ((e.submitter && e.submitter.value) === 'mail')
+      location.href = 'mailto:harshrajpathak10@gmail.com?subject=' + encodeURIComponent('Project enquiry') + '&body=' + encodeURIComponent(msg);
+    else
+      window.open('https://wa.me/918448943149?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  });
 
   $('#yr').textContent = new Date().getFullYear();
 })();
